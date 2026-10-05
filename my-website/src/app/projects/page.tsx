@@ -41,12 +41,6 @@ export default function Projects()
             link: "/projects/apocalypse-commander"
         },
         {
-            image: "/images/GeminiLogo.png",
-            title: "AI-Powered Project Idea Generator",
-            text: "AI Wrapper with Google Gemini",
-            link: "/projects/ai-wrapper"
-        },
-        {
             image: "/images/AutomationArmsFactory.png",
             title: "Automation Arms Factory",
             text: "My second mobile game made with Unity",
