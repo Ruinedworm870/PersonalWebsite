@@ -60,12 +60,6 @@ export default function About()
             title: "SQL",
             text: "",
             link: ""
-        },
-        {
-            image: "/images/Lua.png",
-            title: "Lua",
-            text: "",
-            link: ""
         }
     ];
     

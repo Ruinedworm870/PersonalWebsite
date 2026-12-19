@@ -57,12 +57,6 @@ export default function Projects()
             title: "College Programs",
             text: "Contains all of the programs I wrote in college",
             link: "/projects/college-programs"
-        },
-        {
-            image: "/images/RockSimulator.png",
-            title: "Rock Simulator",
-            text: "My first Roblox game",
-            link: "/projects/rock-simulator"
         }
     ];
     
